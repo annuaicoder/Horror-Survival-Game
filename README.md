@@ -1,5 +1,5 @@
-# 3d-dungeon-godot-4
+# Godot Horror Game
 
-Fork of https://github.com/uheartbeast/3d-dungeon ported to Godot 4.2
+## From My Orignal Youtube Video
 
-A lot of code (related to Tweens specifically) has become deprecated, and changes were needed.
+### In Progress
